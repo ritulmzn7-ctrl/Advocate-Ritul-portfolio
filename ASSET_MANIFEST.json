@@ -1,0 +1,155 @@
+{
+  "articles": 18,
+  "certificates": [
+    {
+      "issuer": "Cybersecurity",
+      "title": "Security Blue Team Digital Forensics",
+      "path": "certificates/cybersecurity/security-blue-team-digital-forensics.jpg"
+    },
+    {
+      "issuer": "Data Privacy",
+      "title": "DPDP Course Certificate",
+      "path": "certificates/data-privacy/dpdp-course-certificate.jpg"
+    },
+    {
+      "issuer": "EY Forage",
+      "title": "EY Technology Risk Job Simulation",
+      "path": "certificates/forage/ey-technology-risk-job-simulation.jpg"
+    },
+    {
+      "issuer": "White & Case Forage",
+      "title": "White & Case M&A Job Simulation",
+      "path": "certificates/forage/white-case-ma-job-simulation.jpg"
+    },
+    {
+      "issuer": "Google Ads",
+      "title": "AI-Powered Performance Ads",
+      "path": "certificates/google/ai-powered-performance-ads.jpg"
+    },
+    {
+      "issuer": "Google Ads",
+      "title": "AI-Powered Shopping Ads",
+      "path": "certificates/google/ai-powered-shopping-ads.jpg"
+    },
+    {
+      "issuer": "Google",
+      "title": "Conversion Optimisation Certification",
+      "path": "certificates/google/conversion-optimisation-certification.jpg"
+    },
+    {
+      "issuer": "Google",
+      "title": "Fundamentals of Digital Marketing",
+      "path": "certificates/google/fundamentals-of-digital-marketing.jpg"
+    },
+    {
+      "issuer": "Google",
+      "title": "Google Analytics Certification",
+      "path": "certificates/google/google-analytics-certification.jpg"
+    },
+    {
+      "issuer": "HCL",
+      "title": "SOAR AI for Educators",
+      "path": "certificates/hcl/soar-ai-for-educators.pdf"
+    },
+    {
+      "issuer": "HCL",
+      "title": "SOAR AI to Be Aware",
+      "path": "certificates/hcl/soar-ai-to-be-aware.pdf"
+    },
+    {
+      "issuer": "International Law",
+      "title": "UNCITRAL International Commercial Arbitration",
+      "path": "certificates/international-law/uncitral-international-commercial-arbitration.jpg"
+    },
+    {
+      "issuer": "Legal Drafting",
+      "title": "UniAthena Basics of Legal Drafting",
+      "path": "certificates/legal-drafting/uniathena-basics-of-legal-drafting.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Bail as a Tool for Speedy Justice",
+      "path": "certificates/manupatra/bail-as-a-tool-for-speedy-justice.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Evidence Act: An Interdisciplinary Approach",
+      "path": "certificates/manupatra/evidence-act-interdisciplinary-approach.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Legal English: Ace Legalese",
+      "path": "certificates/manupatra/legal-english-ace-legalese.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Manupatra Certificate",
+      "path": "certificates/manupatra/manupatra-certificate-18222.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "MCLR Certificate",
+      "path": "certificates/manupatra/mclr-certificate.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Supreme Court Practice & Procedures",
+      "path": "certificates/manupatra/supreme-court-practice-procedures.pdf"
+    },
+    {
+      "issuer": "Manupatra",
+      "title": "Understanding Legal Research",
+      "path": "certificates/manupatra/understanding-legal-research.pdf"
+    },
+    {
+      "issuer": "Other",
+      "title": "EDUCBA Course Certificate",
+      "path": "certificates/other/educba-course-certificate.jpg"
+    },
+    {
+      "issuer": "Other",
+      "title": "NIELIT CCC Certificate",
+      "path": "certificates/other/nielit-ccc-certificate.pdf"
+    },
+    {
+      "issuer": "Other",
+      "title": "NISM-SEBI Financial Literacy Quiz",
+      "path": "certificates/other/nism-sebi-financial-literacy-quiz.pdf"
+    },
+    {
+      "issuer": "Reliance",
+      "title": "Reliance Certificate 1",
+      "path": "certificates/reliance/reliance-certificate-1.pdf"
+    },
+    {
+      "issuer": "Reliance",
+      "title": "Reliance Certificate 2",
+      "path": "certificates/reliance/reliance-certificate-2.pdf"
+    },
+    {
+      "issuer": "Reliance",
+      "title": "Reliance Certificate 3",
+      "path": "certificates/reliance/reliance-certificate-3.pdf"
+    },
+    {
+      "issuer": "Research",
+      "title": "IJLRA Publication Certificate",
+      "path": "certificates/research/ijlra-publication-certificate.pdf"
+    },
+    {
+      "issuer": "SWAYAM",
+      "title": "SWAYAM Course Certificate 1",
+      "path": "certificates/swayam/swayam-course-certificate-1.jpg"
+    },
+    {
+      "issuer": "SWAYAM",
+      "title": "SWAYAM Course Certificate 2",
+      "path": "certificates/swayam/swayam-course-certificate-2.jpg"
+    }
+  ],
+  "profile_assets": [
+    "assets/ritul-photo.jpeg",
+    "assets/ritu-resume.pdf"
+  ],
+  "binary_files_included": true
+}

@@ -1,0 +1,30 @@
+# Research page — upload later
+research_complete.html
+research_complete_html-*/
+research/
+
+# Test image — keep locally, exclude from Git
+certificates/previews/test-preview.jpg
+
+# Backups and temporary files
+*.bak
+*.backup*
+*.before_*
+*.pre_edit_*
+*.pyc
+__pycache__/
+
+# Private archives and compressed bundles
+portfolio_private_archive*/
+*.zip
+*.7z
+*.rar
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
